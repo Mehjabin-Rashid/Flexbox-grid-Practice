@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Flexbox</title>  
+    <link rel="stylesheet" href="./Flex.css">
+
+    <style>
+        /* Flexbox Examples */
+        .flexbox-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 15px;
+        }
+        
+        .flexbox-container-1-1 {
+            display: flex;
+            flex-direction: column;
+            flex-basis: 100%;
+            gap: 15px;
+        }
+        
+        .flexbox-container-1-2 {
+            display: flex;
+            flex-basis: 100%;
+        }
+
+        @media (min-width: 768px) {
+            .flexbox-container-1-1 {
+                flex-direction: row;
+                flex-wrap: wrap;
+                flex-basis: 60%;
+            }
+            .flexbox-container-1-2 {
+                flex-basis: 38%;
+            }
+            .a {
+                flex-basis: calc(50% - 7.5px);
+            }
+            .b {
+                flex-basis: calc(50% - 7.5px);
+            }
+        }
+
+        /* Grid Layout */
+        .grid-container {
+            display: grid;
+            grid-template-rows: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        @media (min-width: 768px) {
+            .grid-container {
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: 1fr 1fr;
+                grid-template-areas:
+                    "a b c"
+                    "d d c";
+            }
+            .grid-container .a {
+                grid-area: a;
+            }
+            .grid-container .b {
+                grid-area: b;
+            }
+            .grid-container .c {
+                grid-area: c;
+            }
+            .grid-container .d {
+                grid-area: d;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <a href="../index.html" class="back-btn">← Back to Home</a>
+        
+        <div class="page-header">
+            <h1>Advanced Flexbox & Grid Layouts</h1>
+            <p>Responsive layout examples combining Flexbox and CSS Grid</p>
+        </div>
+
+        <!-- Flexbox Layout Example -->
+        <div class="container">
+            <h2 class="layout-title">🔧 Responsive Flexbox Layout</h2>
+            <div class="flexbox-container">
+                <div class="flexbox-container-1-1">
+                    <div class="item a">Flex Item A</div>
+                    <div class="item b">Flex Item B</div>
+                    <div class="item d">Flex Item D</div>
+                </div>
+                <div class="flexbox-container-1-2">
+                    <div class="item c">Flex Sidebar C</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Grid Layout Example -->
+        <div class="container">
+            <h2 class="layout-title">📊 CSS Grid Areas Layout</h2>
+            <div class="grid-container">
+                <div class="item a">Grid Area A</div>
+                <div class="item b">Grid Area B</div>
+                <div class="item c">Grid Sidebar C</div>
+                <div class="item d">Grid Footer D</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

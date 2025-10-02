@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Layout Example</title>
+    <link rel="stylesheet" href="./Grid.css">
+
+    <style>
+        .container {
+            height: 100%;
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            grid-template-rows: 80px 1fr 60px;
+            grid-template-areas:
+                "menu header"
+                "menu content"
+                "menu footer";
+        }
+
+        .header {
+            grid-area: header;
+        }
+
+        .footer {
+            grid-area: footer;
+        }
+
+        .content {
+            grid-area: content;
+        }
+
+        .menu {
+            grid-area: menu;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+                grid-template-rows: 80px 200px 1fr 60px;
+                grid-template-areas:
+                    "header"
+                    "menu"
+                    "content"
+                    "footer";
+            }
+            
+            .menu {
+                flex-direction: row;
+                overflow-x: auto;
+                padding: 1rem;
+            }
+            
+            .menu-item {
+                min-width: 120px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="../index.html" class="back-btn">← Back to Home</a>
+    
+    <div class="page-wrapper">
+        <div class="container">
+            <div class="header">
+                <h1>🎯 Advanced CSS Grid Layout</h1>
+                <p>Professional webpage structure using CSS Grid Areas</p>
+            </div>
+            
+            <div class="menu">
+                <div class="menu-item">🏠 Home</div>
+                <div class="menu-item">📊 Dashboard</div>
+                <div class="menu-item">👥 Users</div>
+                <div class="menu-item">📈 Analytics</div>
+                <div class="menu-item">⚙️ Settings</div>
+                <div class="menu-item">📞 Contact</div>
+            </div>
+            
+            <div class="content">
+                <h2>Main Content Area</h2>
+                
+                <div class="content-card">
+                    <h3>📋 Grid Layout Benefits</h3>
+                    <p>CSS Grid provides powerful two-dimensional layout capabilities that make it perfect for complex page structures. This example demonstrates a typical web application layout with a sidebar navigation, header, main content area, and footer.</p>
+                </div>
+                
+                <div class="content-card">
+                    <h3>🎨 Responsive Design</h3>
+                    <p>The layout automatically adapts to different screen sizes using CSS Grid Areas and media queries. On mobile devices, the sidebar transforms into a horizontal scrollable menu for better user experience.</p>
+                </div>
+                
+                <div class="content-card">
+                    <h3>⚡ Modern Web Standards</h3>
+                    <p>This layout uses modern CSS techniques including Grid Areas, gradients, backdrop filters, and smooth transitions to create a professional and engaging user interface.</p>
+                </div>
+            </div>
+            
+            <div class="footer">
+                <span>© 2025 CSS Grid Demo</span>
+                <span>Built with ❤️ using CSS Grid</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

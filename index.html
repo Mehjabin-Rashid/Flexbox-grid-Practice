@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox & Grid Practice</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo"><i class="fas fa-code"></i> CSS Layout Practice</h1>
+            <ul class="nav-menu">
+                <li><a href="#flexbox">Flexbox</a></li>
+                <li><a href="#grid">Grid</a></li>
+                <li><a href="#examples">Examples</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Master CSS Flexbox & Grid</h1>
+            <p class="hero-subtitle">Learn modern CSS layout techniques with interactive examples</p>
+            <div class="hero-buttons">
+                <a href="#flexbox" class="btn btn-primary">Explore Flexbox</a>
+                <a href="#grid" class="btn btn-secondary">Explore Grid</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flexbox Section -->
+    <section id="flexbox" class="section">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-arrows-alt"></i>
+                Flexbox Examples
+            </h2>
+            <div class="demo-grid">
+                <div class="demo-card">
+                    <h3>Basic Flexbox Layout</h3>
+                    <div class="flex-demo">
+                        <div class="flex-container basic-flex">
+                            <div class="flex-item">1</div>
+                            <div class="flex-item">2</div>
+                            <div class="flex-item">3</div>
+                            <div class="flex-item">4</div>
+                        </div>
+                    </div>
+                    <p class="demo-description">Basic flex container with equal spacing</p>
+                </div>
+
+                <div class="demo-card">
+                    <h3>Flex Direction Column</h3>
+                    <div class="flex-demo">
+                        <div class="flex-container column-flex">
+                            <div class="flex-item">A</div>
+                            <div class="flex-item">B</div>
+                            <div class="flex-item">C</div>
+                        </div>
+                    </div>
+                    <p class="demo-description">Vertical arrangement using flex-direction: column</p>
+                </div>
+
+                <div class="demo-card">
+                    <h3>Justify Content</h3>
+                    <div class="flex-demo">
+                        <div class="flex-container justify-flex">
+                            <div class="flex-item">X</div>
+                            <div class="flex-item">Y</div>
+                            <div class="flex-item">Z</div>
+                        </div>
+                    </div>
+                    <p class="demo-description">Space between items using justify-content</p>
+                </div>
+            </div>
+            
+            <div class="link-card">
+                <h4><i class="fas fa-external-link-alt"></i> Advanced Flexbox Example</h4>
+                <p>See a complex flexbox layout in action</p>
+                <a href="Flex Box Game/Flex.html" target="_blank" class="btn btn-outline">View Example</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Grid Section -->
+    <section id="grid" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-th"></i>
+                CSS Grid Examples
+            </h2>
+            <div class="demo-grid">
+                <div class="demo-card">
+                    <h3>Basic Grid Layout</h3>
+                    <div class="grid-demo">
+                        <div class="grid-container basic-grid">
+                            <div class="grid-item item-1">1</div>
+                            <div class="grid-item item-2">2</div>
+                            <div class="grid-item item-3">3</div>
+                            <div class="grid-item item-4">4</div>
+                            <div class="grid-item item-5">5</div>
+                            <div class="grid-item item-6">6</div>
+                        </div>
+                    </div>
+                    <p class="demo-description">3x2 grid with equal-sized items</p>
+                </div>
+
+                <div class="demo-card">
+                    <h3>Grid Areas</h3>
+                    <div class="grid-demo">
+                        <div class="grid-container area-grid">
+                            <div class="grid-item header-item">Header</div>
+                            <div class="grid-item sidebar-item">Sidebar</div>
+                            <div class="grid-item content-item">Content</div>
+                            <div class="grid-item footer-item">Footer</div>
+                        </div>
+                    </div>
+                    <p class="demo-description">Named grid areas for layout structure</p>
+                </div>
+
+                <div class="demo-card">
+                    <h3>Responsive Grid</h3>
+                    <div class="grid-demo">
+                        <div class="grid-container responsive-grid">
+                            <div class="grid-item">Auto</div>
+                            <div class="grid-item">Fit</div>
+                            <div class="grid-item">Grid</div>
+                            <div class="grid-item">Layout</div>
+                        </div>
+                    </div>
+                    <p class="demo-description">Auto-fit columns that adapt to screen size</p>
+                </div>
+            </div>
+
+            <div class="link-card">
+                <h4><i class="fas fa-external-link-alt"></i> Advanced Grid Layout</h4>
+                <p>Explore a complete page layout with CSS Grid</p>
+                <a href="Grid Game/Grid-header.html" target="_blank" class="btn btn-outline">View Example</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 CSS Layout Practice. Built with Flexbox & Grid.</p>
+                <div class="footer-links">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-codepen"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
